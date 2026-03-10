@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Mark</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="Zeus.jpg" class="logo-img">
+                <span>Portfolio</span>
+            </a>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">About Me</h1>
+            <p class="page-subtitle">The story behind the passion</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-section">
+                    <div class="image-frame">
+                        <div class="about-image-placeholder">
+                            <img src="IMG20240529084241-removebg-preview.png" alt="My Photo" class="about-photo">
+                        </div>
+                        <div class="experience-badge">
+                            <span class="years">5+</span>
+                            <span class="text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content-section">
+                    <h2 class="section-heading">Who Am I?</h2>
+                    <p class="about-text">
+                        Hello! I'm a passionate individual who believes in the power of creativity and discipline. 
+                        My journey began when I first picked up a guitar at age 15, and since then, I've been 
+                        constantly exploring new ways to express myself.
+                    </p>
+                    <p class="about-text">
+                        Whether it's strumming chords that resonate with emotions or smashing a shuttlecock on 
+                        the badminton court, I give my 100% to everything I love. I believe that life is about 
+                        finding harmony between different passions.
+                    </p>
+                    
+                    <div class="personal-info">
+                        <div class="info-row">
+                            <span class="info-title">Name:</span>
+                            <span class="info-value">Mark Lawrence S. Tatel</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-title">Birthday:</span>
+                            <span class="info-value">March 13, 2005</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-title">Location:</span>
+                            <span class="info-value">41 Sta. Brigida St. Karuhatan Valenzuela City</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-title">Interests:</span>
+                            <span class="info-value">Music, Sports, Games, Travel</span>
+                        </div>
+                    </div>
+
+                    <div class="about-buttons">
+                        <a href="contact.html" class="btn btn-primary">Let's Connect</a>
+                        <a href="https://www.facebook.com/share/181NbdAtwJ/" class="btn btn-outline">Download CV</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="philosophy-section">
+                <h2 class="section-heading text-center">My Philosophy</h2>
+                <div class="philosophy-cards">
+                    <div class="philosophy-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Passion First</h3>
+                        <p>Everything I do comes from the heart. Passion is the fuel that drives excellence.</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="card-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3>Never Stop Growing</h3>
+                        <p>Every day is an opportunity to learn something new and become better.</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="card-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Share & Inspire</h3>
+                        <p>True success is when you can inspire others to pursue their dreams.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Mark Lawrence S. Tatel. Crafted with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
